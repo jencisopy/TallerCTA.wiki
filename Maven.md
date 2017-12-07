@@ -7,6 +7,7 @@
    - ArtifactId (nombre del proyecto)
    - Versión. 
    - Developers
+   - Properties.
    - Dependencies.
    - Repositories.
 
