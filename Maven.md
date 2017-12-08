@@ -20,3 +20,5 @@ Links
 [Repositorio Central ](http://central.sonatype.org/)
 
 [Repositorio Central Search ](https://search.maven.org/)
+
+[Repositorio Central Carpetas](https://repo.maven.apache.org/maven2/)
