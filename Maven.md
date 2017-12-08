@@ -12,7 +12,7 @@
    - Versión. 
    - Developers
    - Properties.
-   - Dependencies.
+   - **Dependencies.**
    - Repositories.
 
 
