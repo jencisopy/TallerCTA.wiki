@@ -1,6 +1,6 @@
-# Charla TRABAJO EN EQUIPO.
+## TALLER TRABAJO EN EQUIPO.
 ## Temas
-* [Maven](https://github.com/jencisopy/CharlaCta/wiki/Maven)
+* [Maven](https://github.com/jencisopy/TallerCta/wiki/Maven)
 * Git.
 * Jira.
 
