@@ -6,4 +6,9 @@
 [Julio Conde](https://www.youtube.com/watch?v=fxolktqi3Rs&list=PL353A30C7CCE5098F)  
 
 ## Comandos  
+init  
+clone  
+push  
+pull  
+fetch
 
