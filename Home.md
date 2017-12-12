@@ -1,7 +1,7 @@
 ## TALLER TRABAJO EN EQUIPO.
-## Temas
+
 * [Maven](https://github.com/jencisopy/TallerCta/wiki/Maven)
-* Git.
+* [Git](https://github.com/jencisopy/TallerCTA/wiki/Git)
 * Jira.
 
 
