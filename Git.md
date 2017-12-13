@@ -7,7 +7,7 @@
 
 ### Comandos básicos 
 init  
-clone 
+clone  
 add  
 commit   
 push  
