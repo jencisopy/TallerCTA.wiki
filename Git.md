@@ -7,8 +7,12 @@
 
 ## Comandos  
 init  
-clone  
+clone 
+add  
+commit   
 push  
 pull  
-fetch
+fetch  
+checkout  
+merge  
 
